@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cbIpHbIu — Биография</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #111111;
+      color: #f0f0f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    /* Верхний блок: карточка слева + текст справа */
+    .hero {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+      margin-bottom: 60px;
+    }
+    .profile-card {
+      flex: 0 0 300px;
+    }
+    .profile-card img {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+      margin-bottom: 14px;
+      background: #000;
+    }
+    .schedule {
+      font-size: 14px;
+      color: #aaaaaa;
+    }
+    .schedule p { margin-bottom: 4px; }
+    .about h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+    .about p {
+      margin-bottom: 16px;
+      color: #dcdcdc;
+      font-size: 16px;
+    }
+    /* Блок вопросов и ответов */
+    .faq-section {
+      margin-bottom: 60px;
+    }
+    .faq-section h2 {
+      font-size: 26px;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+    .faq-hint {
+      font-size: 14px;
+      color: #888888;
+      margin-bottom: 24px;
+    }
+    details {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+    details:hover {
+      border-color: #444444;
+    }
+    summary {
+      padding: 18px 20px;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #ffffff;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-size: 22px;
+      color: #f5c542;
+      transition: transform 0.2s;
+    }
+    details[open] summary::after {
+      content: "−";
+    }
+    .faq-content {
+      padding: 0 20px 20px 20px;
+      color: #cccccc;
+      font-size: 15px;
+      border-top: 1px solid #252525;
+      padding-top: 14px;
+    }
+    /* Карточки соцсетей внутри ответа */
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .link-card {
+      background: #222222;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #333;
+    }
+    .link-card h4 {
+      color: #fff;
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+    .link-card p {
+      font-size: 13px;
+      color: #aaa;
+      margin-bottom: 10px;
+    }
+    .link-card a {
+      display: inline-block;
+      color: #f5c542;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .link-card a:hover { text-decoration: underline; }
+    /* Подвал */
+    footer {
+      border-top: 1px solid #222222;
+      padding-top: 30px;
+      color: #777777;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    footer a {
+      color: #aaaaaa;
+      text-decoration: none;
+    }
+    footer a:hover { color: #ffffff; }
+
+    /* Адаптация под телефон */
+    @media (max-width: 720px) {
+      .hero { flex-direction: column; }
+      .profile-card { width: 100%; max-width: 340px; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="container">
+
+    <!-- Главный блок -->
+    <section class="hero">
+      <div class="profile-card">
+        <img src="Frame_1.png" alt="cbIpHbIu">
+        <div class="schedule">
+          <p><strong>Рабочие будни:</strong> Учеба.</p>
+          <p><strong>Выходные дни:</strong> Контент, IT-Учеба.</p>
+        </div>
+      </div>
+
+      <div class="about">
+        <h1>Коротко о себе</h1>
+        <p>Я маленький фанат фурри сообщества, и контентмейкер (буду очень рад, если вы будете тоже снимать видео, и присылать его мне на монтаж).</p>
+        <p>В последние дни, я стараюсь не светиться на улице, из-за того что мне нравится покой и ночная тишина.</p>
+        <p>Не воспринимайте мои шутки всерьёз, я же не хочу обидеть вас, у меня реально специфический юмор. И, скорее всего, я спустя пару секунд начну извиняться, говоря что это была плохая шутка.</p>
+      </div>
+    </section>
+
+    <!-- Выворачивающиеся кнопочки -->
+    <section class="faq-section" id="faq">
+      <h2>Вопросы и ответы</h2>
+      <p class="faq-hint">Нажмите на кнопку — ответ выдвинется прямо из неё. Повторное нажатие закрывает её обратно.</p>
+
+      <details>
+        <summary>Чем занимаешься сейчас?</summary>
+        <div class="faq-content">
+          Программированием, чаще всего болтаю с друзьями в дс, и делаю контент на ютуб - ниже оставил ссылки на мой дс, стим и ютуб.
+        </div>
+      </details>
+
+      <details>
+        <summary>Мои соцсети (Steam, Discord, YouTube)</summary>
+        <div class="faq-content">
+          <div class="links-grid">
+            <div class="link-card">
+              <h4>Steam</h4>
+              <p>Можно увидеть во что я играю, и добавить меня в стиме!</p>
+              <a href="https://steamcommunity.com/profiles/76561198749890388/" target="_blank">Тыкни на меня →</a>
+            </div>
+            <div class="link-card">
+              <h4>Мой дискорд</h4>
+              <p>Тут тоже можно меня добавить в друзья, чтобы созваниваться.</p>
+              <a href="https://discord.com/users/1468701863577915676" target="_blank">Тыкни на меня →</a>
+            </div>
+            <div class="link-card">
+              <h4>Ютуб</h4>
+              <p>Мой контент, снятый на публику (мелкие клипы я не выкладываю).</p>
+              <a href="https://youtube.com/@cbiphu4ek?si=Booj5n0GU1s-9Kcu" target="_blank">Тыкни на меня →</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>Как выглядит обычный день?</summary>
+        <div class="faq-content">
+          Желательно утро, а так с гигиены, дел по дому, и диким желанием поиграть с кем-нибудь сегодня.
+        </div>
+      </details>
+
+      <details>
+        <summary>Откуда взялось имя cbIpHbIu?</summary>
+        <div class="faq-content">
+          Это моя кличка, ей уже больше двух лет, и я использую её как замену имени. Чаще всего обращайтесь ко мне как к сыру (буквально, говоря не «имя», а «сыр / сырный» или как вам удобней).
+        </div>
+      </details>
+
+      <details>
+        <summary>Какие принципы для тебя важны?</summary>
+        <div class="faq-content">
+          Смех без обиды, и без токсичности, шутки без серьезности, и обнимашки ^^
+        </div>
+      </details>
+
+      <details>
+        <summary>Остальные вопросы</summary>
+        <div class="faq-content">
+          Можно узнать напрямую, я отвечу на любой вопрос, любой сложности ヾ(• ω• `)o
+        </div>
+      </details>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+      <div>
+        <strong>cbIpHbIu</strong> — биография дополняется по мере появления новых фактов. Есть что рассказать или спросить — пишите. :D<br>
+        <span>© 2026 cbIpHbIu</span>
+      </div>
+      <div>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
